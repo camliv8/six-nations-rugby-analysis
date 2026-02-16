@@ -1,0 +1,92 @@
+# Six Nations Rugby Analysis Project
+
+![Six Nations Rugby Workflow](six_nations_workflow.png)
+
+## Project Overview
+
+This project analyzes **Six Nations Rugby match data (2000–2025)** to compare team performance across seasons, visualize trends, and predict the next season's likely outcomes. The project demonstrates **data cleaning, aggregation, advanced visualizations, trend analysis, consistency metrics, and predictive modeling**.
+
+---
+
+## Project Goals
+
+1. Compare team wins and losses across seasons.  
+2. Visualize points scored vs. conceded and rolling win ratios.  
+3. Identify most consistent teams using statistical measures.  
+4. Forecast next season’s win ratios using linear regression.  
+5. Create portfolio-ready insights with clear visuals and commentary.
+
+---
+
+## Tools & Libraries Used
+
+| Step | Tool / Library | Purpose |
+|------|----------------|---------|
+| Data Loading & Cleaning | Python, pandas | Load CSV, clean and prepare dataset |
+| Data Aggregation | pandas | Aggregate stats per team per season |
+| Visualization | matplotlib, seaborn | Trend lines, scatter plots, heatmaps |
+| Advanced Features | pandas, numpy | Rolling averages, point differential, consistency analysis |
+| Predictive Modeling | scikit-learn | Linear regression to forecast next season |
+| Notebook / IDE | Jupyter Notebook / VS Code | Interactive analysis and portfolio-ready presentation |
+
+---
+
+## Analysis Results
+
+### Most Consistent Teams (Lowest Std Dev of Win Ratio)
+
+| Team     | Std Dev of Win Ratio |
+|----------|-------------------|
+| Italy    | 0.139             |
+| England  | 0.194             |
+| Scotland | 0.195             |
+| Ireland  | 0.197             |
+| France   | 0.221             |
+| Wales    | 0.326             |
+
+### Predicted Win Ratios for Next Season (2026)
+
+| Team     | Predicted Win Ratio |
+|----------|-------------------|
+| France   | 1.059             |
+| England  | 0.836             |
+| Ireland  | 0.525             |
+| Scotland | 0.367             |
+| Italy    | 0.163             |
+| Wales    | -0.241            |
+
+### Top Historical Performers (Highest Average Win Ratio)
+
+| Team     | Avg Win Ratio |
+|----------|---------------|
+| Ireland  | 0.685         |
+| England  | 0.662         |
+| France   | 0.646         |
+| Wales    | 0.492         |
+| Scotland | 0.331         |
+| Italy    | 0.123         |
+
+### Insights
+
+- **France and England** are predicted to perform best next season.  
+- **Italy and England** show the most consistent win ratios historically.  
+- Rolling averages and heatmaps highlight long-term trends and dominance periods.  
+
+---
+
+## Visualizations
+
+- Wins over seasons per team  
+- Points differential heatmap  
+- Win ratio vs point differential regression  
+- Rolling 3-season win ratio trends  
+
+(See Jupyter Notebook for all visualizations)
+
+---
+
+## How to Run
+
+1. Clone the repository:  
+```bash
+git clone https://github.com/YOUR_USERNAME/six-nations-rugby-analysis.git
